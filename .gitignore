@@ -1,0 +1,16 @@
+# Only the TP folders go to GitHub
+/*
+!/.gitignore
+!/tp1_*/
+!/tp2_*/
+!/tp3_*/
+!/tp4_*/
+!/tp5_*/
+!/tp6_*/
+!/tp7_*/
+
+# Datasets and big files are downloaded again by the notebooks
+data/
+checkpoints/
+.ipynb_checkpoints/
+*.pt
